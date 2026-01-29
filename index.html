@@ -1,0 +1,338 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description"
+        content="Hopetizzy - Frontend Developer, Student, and Music Producer. Portfolio exploring my web development projects and creative works.">
+    <title>Hopetizzy | Frontend Developer & Creator</title>
+
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;600;700;800&display=swap"
+        rel="stylesheet">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+
+    <!-- Icons -->
+    <script src="https://unpkg.com/feather-icons"></script>
+</head>
+
+<body>
+
+    <!-- Custom Cursor -->
+    <div class="cursor"></div>
+    <div class="cursor-follower"></div>
+
+    <!-- Canvas Background -->
+    <canvas id="canvas-bg"></canvas>
+
+    <!-- Navigation -->
+    <nav class="navbar">
+        <div class="container nav-container">
+            <a href="#" class="logo">
+                <img src="IMG_3405.PNG" alt="Hopetizzy Logo" class="logo-img">
+            </a>
+            <ul class="nav-links">
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#projects">Work</a></li>
+                <li><a href="#contact" class="btn-nav">Let's Talk</a></li>
+            </ul>
+            <div class="menu-toggle" id="mobile-menu">
+                <span class="bar"></span>
+                <span class="bar"></span>
+                <span class="bar"></span>
+            </div>
+        </div>
+    </nav>
+
+    <!-- Hero Section -->
+    <header class="hero" id="home">
+        <div class="container hero-container">
+            <div class="hero-content">
+                <span class="badge">Frontend Developer & Producer</span>
+                <h1 class="hero-title">
+                    <span id="tw-1"></span>
+                    <span id="tw-2" class="gradient-text"></span>
+                    <span class="cursor-blink">|</span>
+                </h1>
+                <p class="hero-text">
+                    I'm <strong>Hopetizzy</strong>. A creative builder blending code and sound to craft memorable
+                    digital products. Currently mastering React.js and building the future.
+                </p>
+                <div class="hero-buttons">
+                    <a href="#projects" class="btn btn-primary">View Projects</a>
+                    <a href="#contact" class="btn btn-outline">Contact Me</a>
+                </div>
+            </div>
+            <div class="hero-visual">
+                <!-- Abstract visual representation -->
+                <div class="glow-orb orb-1"></div>
+                <div class="glow-orb orb-2"></div>
+                <div class="glass-card hero-card">
+                    <div class="card-header">
+                        <span class="dot red"></span>
+                        <span class="dot yellow"></span>
+                        <span class="dot green"></span>
+                    </div>
+                    <div class="card-body">
+                        <code>
+                            <span class="c-purple">const</span> developer = {<br>
+                            &nbsp;&nbsp;name: <span class="c-green">'Hopetizzy'</span>,<br>
+                            &nbsp;&nbsp;focus: <span class="c-green">'Frontend'</span>,<br>
+                            &nbsp;&nbsp;loves: [<span class="c-green">'Music'</span>, <span class="c-green">'AI'</span>, <span class="c-green">'Gaming'</span>]<br>
+                            };
+                        </code>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </header>
+
+    <!-- About Section -->
+    <section class="about" id="about">
+        <div class="container about-container">
+            <div class="section-header">
+                <h2 class="section-title">About Me</h2>
+                <p class="section-subtitle">Who is behind the code?</p>
+            </div>
+            <div class="bento-grid">
+                <!-- Cell 1: The Bio (Wide) -->
+                <div class="bento-item bio-cell glass-card">
+                    <h3>The Code Architect</h3>
+                    <p>I build clean, responsive, and functional websites. I hate bugs and love solving complex problems
+                        with simple, elegant code. My mission is to bridge the gap between human creativity and digital
+                        logic.</p>
+                </div>
+
+                <!-- Cell 2: Digital ID (Tall) -->
+                <div class="bento-item id-cell glass-card">
+                    <div class="id-header">
+                        <span class="status-dot"></span> Online
+                    </div>
+                    <div class="id-avatar">
+                        <img src="IMG_3405.PNG" alt="Avatar">
+                    </div>
+                    <div class="id-info">
+                        <h4>Hopetizzy</h4>
+                        <span class="id-role">LVL. 24 Developer</span>
+                        <div class="location"><i data-feather="map-pin"></i> Digital Void</div>
+                    </div>
+                </div>
+
+                <!-- Cell 3: Gamified Stats (Wide) -->
+                <div class="bento-item stats-cell glass-card">
+                    <h3>Character Stats</h3>
+                    <div class="stat-row">
+                        <span class="stat-label">Logic</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 90%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Creativity</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 85%"></div>
+                        </div>
+                    </div>
+                    <div class="stat-row">
+                        <span class="stat-label">Rhythm</span>
+                        <div class="progress-bar">
+                            <div class="progress-fill" style="width: 95%"></div>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Cell 4: The Vibe (Small) -->
+                <div class="bento-item vibe-cell glass-card">
+                    <i data-feather="music"></i>
+                    <p>Current Vibe: <br><strong>Lo-Fi & Code</strong></p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section class="skills" id="skills">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">My Arsenal</h2>
+                <p class="section-subtitle">Technologies & Tools I work with</p>
+            </div>
+            <div class="marquee-container">
+                <!-- Row 1: Left Scroll (Languages & Core) -->
+                <div class="marquee-track scroll-left">
+                    <div class="tech-chip"><i data-feather="box"></i> HTML5</div>
+                    <div class="tech-chip"><i data-feather="layout"></i> CSS3</div>
+                    <div class="tech-chip"><i data-feather="code"></i> JavaScript</div>
+                    <div class="tech-chip feature"><i data-feather="cpu"></i> React.js</div>
+                    <div class="tech-chip"><i data-feather="server"></i> Node.js</div>
+                    <div class="tech-chip"><i data-feather="database"></i> SQL</div>
+                    <!-- Duplicates for Loop -->
+                    <div class="tech-chip"><i data-feather="box"></i> HTML5</div>
+                    <div class="tech-chip"><i data-feather="layout"></i> CSS3</div>
+                    <div class="tech-chip"><i data-feather="code"></i> JavaScript</div>
+                    <div class="tech-chip feature"><i data-feather="cpu"></i> React.js</div>
+                    <div class="tech-chip"><i data-feather="server"></i> Node.js</div>
+                    <div class="tech-chip"><i data-feather="database"></i> SQL</div>
+                    <!-- Duplicates for Loop -->
+                    <div class="tech-chip"><i data-feather="box"></i> HTML5</div>
+                    <div class="tech-chip"><i data-feather="layout"></i> CSS3</div>
+                    <div class="tech-chip"><i data-feather="code"></i> JavaScript</div>
+                    <div class="tech-chip feature"><i data-feather="cpu"></i> React.js</div>
+                </div>
+
+                <!-- Row 2: Right Scroll (Tools & Design) -->
+                <div class="marquee-track scroll-right">
+                    <div class="tech-chip"><i data-feather="git-branch"></i> Git</div>
+                    <div class="tech-chip"><i data-feather="github"></i> GitHub</div>
+                    <div class="tech-chip"><i data-feather="terminal"></i> VS Code</div>
+                    <div class="tech-chip"><i data-feather="figma"></i> Figma</div>
+                    <div class="tech-chip"><i data-feather="music"></i> FL Studio</div>
+                    <div class="tech-chip"><i data-feather="headphones"></i> Ableton Live</div>
+                    <!-- Duplicates for Loop -->
+                    <div class="tech-chip"><i data-feather="git-branch"></i> Git</div>
+                    <div class="tech-chip"><i data-feather="github"></i> GitHub</div>
+                    <div class="tech-chip"><i data-feather="terminal"></i> VS Code</div>
+                    <div class="tech-chip"><i data-feather="figma"></i> Figma</div>
+                    <div class="tech-chip"><i data-feather="music"></i> FL Studio</div>
+                    <div class="tech-chip"><i data-feather="headphones"></i> Ableton Live</div>
+                    <!-- Duplicates for Loop -->
+                    <div class="tech-chip"><i data-feather="git-branch"></i> Git</div>
+                    <div class="tech-chip"><i data-feather="github"></i> GitHub</div>
+                    <div class="tech-chip"><i data-feather="terminal"></i> VS Code</div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section class="projects" id="projects">
+        <div class="container">
+            <div class="section-header">
+                <h2 class="section-title">Featured Work</h2>
+                <p class="section-subtitle">Some things I've built lately</p>
+            </div>
+            <div class="projects-grid">
+                <!-- Project 1 Placeholder -->
+                <article class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="portfolio.jpg" class="placeholder-img" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3>Portfolio Website</h3>
+                        <p class="project-desc">This very website! A showcase of my skills in pure HTML, CSS, and modern
+                            UI design principles without reliance on heavy frameworks.</p>
+                        <div class="project-tags">
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JS</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm">View Code <i data-feather="github"></i></a>
+                            <a href="#" class="btn-sm outline">Live Demo <i data-feather="external-link"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 2: TizzyBeatz -->
+                <article class="project-card glass-card" data-tilt>
+                    <div class="project-image">
+                        <img src="tizzybeatz.jpg" class="placeholder-img" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3>TizzyBeatz</h3>
+                        <p class="project-desc">A full-featured music web application for my music career. Stream beats,
+                            view licenses, and connect.</p>
+                        <div class="project-tags">
+                            <span>Web App</span>
+                            <span>Music</span>
+                            <span>Production</span>
+                        </div>
+                        <div class="project-links">
+                            <a href="#" class="btn-sm">View Code <i data-feather="github"></i></a>
+                            <a href="https://tizzybeatz.vercel.app" target="_blank" class="btn-sm outline">Visit Site <i
+                                    data-feather="external-link"></i></a>
+                        </div>
+                    </div>
+                </article>
+
+                <!-- Project 3 Placeholder -->
+                <article class="project-card glass-card">
+                    <div class="project-image">
+                        <img src="comingsoon.jpg" class="placeholder-img" alt="">
+                    </div>
+                    <div class="project-content">
+                        <h3>Coming Soon</h3>
+                        <p class="project-desc">Currently working on new React.js projects. Stay tuned for more amazing
+                            applications!</p>
+                        <div class="project-tags">
+                            <span>React</span>
+                            <span>API</span>
+                        </div>
+                    </div>
+                </article>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact" id="contact">
+        <div class="container contact-container">
+            <div class="contact-content">
+                <h2 class="section-title">Let's Create Together</h2>
+                <p>Have a project in mind or just want to chat about music and tech? Drop me a message.</p>
+                <div class="social-links">
+                    <a href="#" class="social-icon" aria-label="GitHub"><i data-feather="github"></i></a>
+                    <a href="#" class="social-icon" aria-label="Twitter"><i data-feather="twitter"></i></a>
+                    <a href="#" class="social-icon" aria-label="LinkedIn"><i data-feather="linkedin"></i></a>
+                    <a href="mailto:hello@hopetizzy.com" class="social-icon" aria-label="Email"><i
+                            data-feather="mail"></i></a>
+                </div>
+            </div>
+            <!-- TizzyBot Terminal Interface -->
+            <div class="terminal-window glass-card" id="terminal-interface">
+                <div class="terminal-header">
+                    <div class="terminal-buttons">
+                        <span class="close"></span>
+                        <span class="minimize"></span>
+                        <span class="maximize"></span>
+                    </div>
+                    <div class="terminal-title">visitor@hopetizzy:~/contact</div>
+                </div>
+                <div class="terminal-body" id="terminal-body">
+                    <div class="terminal-output">
+                        <p>Welcome to TizzyBot v1.0.0</p>
+                        <p>Type <span class="cmd">help</span> to see available commands.</p>
+                        <br>
+                    </div>
+                    <div class="input-line">
+                        <span class="prompt">visitor@tizzy:~$</span>
+                        <input type="text" id="terminal-input" autofocus autocomplete="off" spellcheck="false">
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2026 Hopetizzy. Built with <i data-feather="heart"></i> and Code.</p>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="script.js"></script>
+    <script>
+        // Initialize Feather Icons
+        feather.replace();
+    </script>
+</body>
+
+</html>
